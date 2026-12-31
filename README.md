@@ -64,5 +64,139 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Eyes Analytics is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://eyes.dev/
+Eyes Analytics provides a privacy‑friendly web and product analytics platform that lets businesses collect, analyze, and visualize user behavior without relying on cookies. Features include cookieless funnels, retention analysis, revenue attribution, and AI‑generated plain‑English insights, all hosted at https://eyes.dev.
+
+**Areas:** Analytics · Privacy · Web · Product · SaaS
+
+## Eyes Analytics on APIs.io
+
+Everything profiled for Eyes Analytics is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/eyes-dev/](https://apis.io/providers/eyes-dev/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Events API](https://apis.io/apis/eyes-dev/events-api/) — Events API for collecting analytics events
+- [Eyes Analytics API](https://apis.io/apis/eyes-dev/eyes-dev-api/) — Eyes Analytics API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-31); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetSitesMeApiKeysResponse](https://apis.io/schemas/eyes-dev/eyes-dev-get-sites-me-api-keys-response/)
+- [GetV1FunnelsDetailResponse](https://apis.io/schemas/eyes-dev/eyes-dev-get-v1-funnels-detail-response/)
+- [GetV1RealtimeResponse](https://apis.io/schemas/eyes-dev/eyes-dev-get-v1-realtime-response/)
+- [PostSitesMeApiKeysResponse](https://apis.io/schemas/eyes-dev/eyes-dev-post-sites-me-api-keys-response/)
+- [PostV1EventsRequest](https://apis.io/schemas/eyes-dev/eyes-dev-post-v1-events-request/)
+- [PostV1EventsResponse](https://apis.io/schemas/eyes-dev/eyes-dev-post-v1-events-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Eyes Dev Context](https://apis.io/jsonld/eyes-dev/eyes-dev-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Eyes Analytics API Rules](https://apis.io/rules/eyes-dev/eyes-dev-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Eyes Analytics Authentication](https://apis.io/security/eyes-dev/eyes-dev-authentication/)
+- [Eyes Analytics Domain Security](https://apis.io/security/eyes-dev/eyes-dev-domain-security/)
+- [Eyes Analytics Vulnerability Disclosure](https://apis.io/security/eyes-dev/eyes-dev-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Eyes Analytics Plans Pricing](https://apis.io/plans/eyes-dev/eyes-dev-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://eyes.dev/)
+- [Documentation](https://docs.eyes.dev/)
+- [Getting started](https://docs.eyes.dev/docs/get-started/quickstart)
+- [Pricing](https://eyes.dev/pricing)
+- [Blog](https://eyes.dev/blog)
+- [Terms of service](https://eyes.dev/terms)
+- [Privacy policy](https://eyes.dev/privacy)
+- [Status](https://status.eyes.dev)
+
+## API Evangelist rating
+
+**Kin Score 51.9** — developing · rubric 0.46.0 · scored 2026-12-31
+
+| Facet | Score |
+|---|---|
+| Discoverability | 64.3 |
+| Contract quality | 53.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 28.6 |
+| Developer ergonomics | 34.9 |
+| Access clarity | 48.5 |
+
+**Agent readiness 35.1** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+
+**Regulatory alignment 29.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/eyes-dev/](https://apis.io/providers/eyes-dev/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Eyes Analytics: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/eyes-dev/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
